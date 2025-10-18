@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مفكرتي مع واتساب</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📒 مفكرتي</h1>
+      <input id="search" placeholder="ابحث في الملاحظات..." />
+    </header>
+
+    <main>
+      <section class="add-note">
+        <input id="note-title" placeholder="عنوان الملاحظة" />
+        <textarea id="note-body" rows="4" placeholder="اكتب ملاحظتك هنا..."></textarea>
+        <div class="actions">
+          <button id="save-btn">إضافة / حفظ</button>
+          <button id="clear-btn">مسح الحقول</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>ملاحظاتي</h2>
+        <div id="notes-list" class="notes-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
